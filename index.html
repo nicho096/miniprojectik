@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSphere | Ultimate Digital Community</title>
+    <link rel="icon" type="image/png" href="logotechsphere.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body class="light-theme">
+
+    <div id="preloader">
+        <div class="loader">
+            <img src="logotechsphere.png" alt="Loading...">
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-wrapper">
+            <a href="#home" class="logo-area">
+                <img src="logotechsphere.png" alt="TechSphere" class="nav-logo">
+                <span class="logo-text">TechSphere<span class="dot">.</span></span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#activities">Program</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme"><i class='bx bx-moon'></i></button>
+                <button class="btn-primary open-modal">Join Squad</button>
+                <div class="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero section">
+        <div class="container hero-grid">
+            <div class="hero-content" data-reveal="left">
+                <div class="badge-wrap">
+                    <span class="badge"><i class='bx bxs-rocket'></i> Kanisius Tech Hub</span>
+                </div>
+                <h1>Empowering The <br>
+                    <span class="text-gradient">Next Gen Tech</span>
+                </h1>
+                <h2 class="typing-text">We build <span id="typewriter"></span><span class="cursor">|</span></h2>
+                <p>Komunitas eksklusif pelajar untuk menguasai lanskap digital. Dari baris kode pertama hingga rilis produk inovatif, kita melangkah bersama.</p>
+                <div class="hero-btns">
+                    <button class="btn-main open-modal">Mulai Berkarya <i class='bx bx-right-arrow-alt'></i></button>
+                    <a href="#about" class="btn-outline">Jelajahi Visi <i class='bx bx-compass'></i></a>
+                </div>
+                
+                <div class="tech-stack">
+                    <p>Powered by:</p>
+                    <div class="stack-icons">
+                        <i class='bx bxl-html5'></i>
+                        <i class='bx bxl-css3'></i>
+                        <i class='bx bxl-javascript'></i>
+                        <i class='bx bxl-figma'></i>
+                        <i class='bx bxl-react'></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual" data-reveal="right">
+                <div class="floating-element el-1"><i class='bx bx-code-alt'></i> Code</div>
+                <div class="floating-element el-2"><i class='bx bxs-paint'></i> Design</div>
+                <div class="floating-element el-3"><i class='bx bx-chip'></i> Innovate</div>
+                <div class="image-wrapper">
+                    <img src="logotechsphere.png" alt="TechSphere Hero" class="main-hero-img">
+                    <div class="img-glow"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-box" data-reveal="up"><h3 class="counter" data-target="150">0</h3><p>Active Members</p></div>
+            <div class="stat-box" data-reveal="up" data-delay="100"><h3 class="counter" data-target="24">0</h3><p>Mini Projects</p></div>
+            <div class="stat-box" data-reveal="up" data-delay="200"><h3 class="counter" data-target="12">0</h3><p>Workshops</p></div>
+            <div class="stat-box" data-reveal="up" data-delay="300"><h3 class="counter" data-target="100">0</h3><span>%</span><p>Dedication</p></div>
+        </div>
+    </section>
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header text-center" data-reveal="up">
+                <span class="sub-title">DNA KOMUNITAS</span>
+                <h2>Lebih Dari Sekadar Ekstrakurikuler</h2>
+                <p>TechSphere lahir dari semangat kolaborasi. Kami percaya bahwa teknologi bukan cuma soal layar dan keyboard, tapi tentang bagaimana kita menyelesaikan masalah di sekitar kita.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item" data-reveal="left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>Ideation</h3>
+                        <p>Berawal dari diskusi ringan di lorong sekolah mengenai minimnya wadah eksplorasi IT terstruktur untuk pelajar.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal="right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>Foundation</h3>
+                        <p>Pembentukan struktur inti dan perumusan kurikulum dasar yang menggabungkan logika pemrograman dan estetika desain.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal="left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>Expansion</h3>
+                        <p>Membuka pintu bagi seluruh peminat teknologi untuk bergabung, berkolaborasi, dan menciptakan *impact* nyata.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="section team-section bg-alt">
+        <div class="container">
+            <div class="section-header text-center" data-reveal="up">
+                <span class="sub-title">CORE TEAM</span>
+                <h2>The Brains Behind TechSphere</h2>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card premium" data-reveal="up">
+                    <div class="card-bg"></div>
+                    <div class="member-info">
+                        <div class="avatar"><i class='bx bxs-crown'></i></div>
+                        <h3>Alfonsus Mahendra</h3>
+                        <span class="role text-gradient">Founder & President</span>
+                        <p>Visioner komunitas dengan fokus pada pengembangan ekosistem teknologi kolaboratif.</p>
+                        <div class="social-links">
+                            <a href="#"><i class='bx bxl-linkedin'></i></a>
+                            <a href="#"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card" data-reveal="up" data-delay="100">
+                    <div class="member-info">
+                        <div class="avatar"><i class='bx bx-code-block'></i></div>
+                        <h3>Nicholas Manuel</h3>
+                        <span class="role">Co-Founder & Tech Lead</span>
+                        <p>Arsitek di balik kurikulum coding dan standarisasi project komunitas.</p>
+                    </div>
+                </div>
+                <div class="team-card" data-reveal="up" data-delay="200">
+                    <div class="member-info">
+                        <div class="avatar"><i class='bx bxs-palette'></i></div>
+                        <h3>Kennard Definno Tsie</h3>
+                        <span class="role">Head of Creative Design</span>
+                        <p>Menjaga identitas visual dan membimbing tim UI/UX ke tingkat selanjutnya.</p>
+                    </div>
+                </div>
+                <div class="team-card" data-reveal="up" data-delay="300">
+                    <div class="member-info">
+                        <div class="avatar"><i class='bx bx-cog'></i></div>
+                        <h3>Kenneth Erlangga</h3>
+                        <span class="role">Operations & Management</span>
+                        <p>Motor penggerak yang memastikan setiap kegiatan berjalan mulus dan sistematis.</p>
+                    </div>
+                </div>
+                <div class="team-card" data-reveal="up" data-delay="400">
+                    <div class="member-info">
+                        <div class="avatar"><i class='bx bx-broadcast'></i></div>
+                        <h3>Ignatius Loyola Haryo</h3>
+                        <span class="role">Public Relations</span>
+                        <p>Jembatan komunikasi TechSphere dengan pihak luar dan calon anggota.</p>
+                    </div>
+                </div>
+                <div class="team-card" data-reveal="up" data-delay="500">
+                    <div class="member-info">
+                        <div class="avatar"><i class='bx bx-bulb'></i></div>
+                        <h3>Alaric Abram Wirjono</h3>
+                        <span class="role">Research & Development</span>
+                        <p>Penjelajah tren digital terbaru untuk selalu memperbarui materi komunitas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities" class="section program-section">
+        <div class="container">
+            <div class="section-header" data-reveal="right">
+                <span class="sub-title">WHAT WE DO</span>
+                <h2>Syllabus & Activities</h2>
+            </div>
+            
+            <div class="program-grid">
+                <div class="program-card glass-card" data-reveal="up">
+                    <div class="icon-box"><i class='bx bx-laptop'></i></div>
+                    <h3>Web Development Bootcamp</h3>
+                    <p>Dari struktur HTML murni hingga interaktivitas JavaScript dan pengenalan framework modern.</p>
+                    <ul class="feature-list">
+                        <li><i class='bx bx-check-circle'></i> Front-End Basics</li>
+                        <li><i class='bx bx-check-circle'></i> Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="program-card glass-card" data-reveal="up" data-delay="150">
+                    <div class="icon-box"><i class='bx bxl-figma'></i></div>
+                    <h3>UI/UX Masterclass</h3>
+                    <p>Pelajari psikologi warna, tipografi, dan *wireframing* untuk menciptakan pengalaman pengguna terbaik.</p>
+                    <ul class="feature-list">
+                        <li><i class='bx bx-check-circle'></i> Prototyping</li>
+                        <li><i class='bx bx-check-circle'></i> User Research</li>
+                    </ul>
+                </div>
+                <div class="program-card glass-card" data-reveal="up" data-delay="300">
+                    <div class="icon-box"><i class='bx bx-git-branch'></i></div>
+                    <h3>Agile Mini Projects</h3>
+                    <p>Simulasi lingkungan kerja industri. Bekerja dalam tim, *version control*, dan *deployment*.</p>
+                    <ul class="feature-list">
+                        <li><i class='bx bx-check-circle'></i> GitHub Workflow</li>
+                        <li><i class='bx bx-check-circle'></i> Final Presentation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section faq-section bg-alt">
+        <div class="container faq-grid">
+            <div class="faq-text" data-reveal="left">
+                <span class="sub-title">BINGUNG?</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Temukan jawaban dari pertanyaan yang paling sering diajukan oleh calon anggota TechSphere.</p>
+                <img src="logotechsphere.png" alt="Logo Watermark" class="faq-watermark">
+            </div>
+            <div class="faq-accordion" data-reveal="right">
+                <div class="accordion-item">
+                    <button class="accordion-header">Apakah harus jago coding dulu? <i class='bx bx-chevron-down'></i></button>
+                    <div class="accordion-content"><p>Sama sekali tidak! TechSphere memiliki kurikulum berjenjang. Kami menyambut pemula dari titik nol hingga yang sudah *advanced*.</p></div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Berapa biaya pendaftarannya? <i class='bx bx-chevron-down'></i></button>
+                    <div class="accordion-content"><p>Pendaftaran saat ini 100% gratis. Kami mencari dedikasi dan semangat belajarmu, bukan uangmu.</p></div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Apakah saya butuh laptop spesifikasi dewa? <i class='bx bx-chevron-down'></i></button>
+                    <div class="accordion-content"><p>Tidak. Selama laptopmu bisa menjalankan browser Google Chrome dengan lancar, kamu sudah siap tempur.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-section">
+        <div class="container text-center" data-reveal="up">
+            <h2>Ready to Write Your First Code?</h2>
+            <p>Berhenti jadi sekadar pengguna teknologi. Mulailah menjadi pencipta.</p>
+            <button class="btn-large open-modal">Bergabung Sekarang <i class='bx bxs-zap'></i></button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top grid-4">
+                <div class="footer-brand">
+                    <a href="#home" class="logo-area">
+                        <img src="logotechsphere.png" alt="TechSphere" class="footer-logo">
+                        <span class="logo-text">TechSphere<span class="dot">.</span></span>
+                    </a>
+                    <p class="brand-desc">Membangun masa depan digital, satu baris kode pada satu waktu.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Eksplorasi</h4>
+                    <ul>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#team">Tim Inti</a></li>
+                        <li><a href="#activities">Program Belajar</a></li>
+                        <li><a href="#faq">Bantuan (FAQ)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Hubungi Kami</h4>
+                    <ul>
+                        <li><i class='bx bx-map'></i> Kolese Kanisius, Jakarta</li>
+                        <li><i class='bx bx-envelope'></i> hello@techsphere.id</li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Dapatkan update teknologi mingguan.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email kamu..." required>
+                        <button type="submit"><i class='bx bxs-paper-plane'></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> TechSphere Community Group.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin-square'></i></a>
+                    <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="joinModal">
+        <div class="modal-content glass-card">
+            <button class="close-modal"><i class='bx bx-x'></i></button>
+            <div class="modal-header">
+                <h3>Join <span class="text-gradient">The Squad</span></h3>
+                <p>Isi data dirimu, dan tim kami akan mengirimkan email konfirmasi.</p>
+            </div>
+            <form id="registrationForm" class="modal-form">
+                <div class="input-group">
+                    <i class='bx bx-user'></i>
+                    <input type="text" id="fullname" placeholder="Nama Lengkap" required>
+                </div>
+                <div class="input-group">
+                    <i class='bx bx-envelope'></i>
+                    <input type="email" id="email" placeholder="Alamat Email Aktif" required>
+                </div>
+                <div class="input-group">
+                    <i class='bx bxs-school'></i>
+                    <input type="text" id="school" placeholder="Asal Sekolah / Institusi" required>
+                </div>
+                <div class="input-group">
+                    <i class='bx bx-target-lock'></i>
+                    <select id="interest" required>
+                        <option value="" disabled selected>Pilih Jalur Minat Utama</option>
+                        <option value="frontend">Front-End (Web Design & UI)</option>
+                        <option value="backend">Back-End (Logic & Database)</option>
+                        <option value="uiux">UI/UX Researcher</option>
+                        <option value="general">Belum tahu, ingin eksplor semua</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Kirim Aplikasi Pendaftaran <i class='bx bx-send'></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
